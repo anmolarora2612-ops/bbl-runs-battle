@@ -1,0 +1,16 @@
+{
+  "name": "BBL Runs Battle",
+  "short_name": "BBL Runs",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1512",
+  "theme_color": "#101a17",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
